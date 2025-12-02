@@ -1,0 +1,11 @@
+{
+    "name": "python-container",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": "..",
+        "args": {
+            "DOCKER_TZ": "US/Central"
+        }
+    },
+    "postCreateCommand": "./.devcontainer/postCreateCommand.sh"
+}
